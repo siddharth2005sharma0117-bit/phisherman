@@ -1,4 +1,4 @@
-# 🎣 Phisherman
+# Phisherman
 
 ### Explainable AI-Powered Phishing Email Detection Platform
 
@@ -10,7 +10,7 @@ Unlike conventional detection systems that primarily classify emails as safe or 
 
 ---
 
-## 🚧 Project Status
+## Project Status
 
 **Currently under active development.**
 
@@ -20,7 +20,7 @@ Features described below represent the intended capabilities and development roa
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Develop an intelligent phishing email detection system.
 - Analyse multiple email-related signals rather than relying exclusively on textual content.
@@ -31,7 +31,7 @@ Features described below represent the intended capabilities and development roa
 
 ---
 
-## ⚙️ Planned Capabilities
+## Planned Capabilities
 
 | Component                | Intended Functionality                                              |
 | ------------------------ | ------------------------------------------------------------------- |
@@ -47,7 +47,7 @@ Features described below represent the intended capabilities and development roa
 
 ---
 
-## 🧠 Research and AI/ML Direction
+## Research and AI/ML Direction
 
 A major focus of Phisherman is investigating how different information sources contribute to phishing email detection.
 
@@ -75,7 +75,7 @@ The final methodology and model selection will be determined through research an
 
 ---
 
-## 🏗️ Planned Technology Stack
+## Planned Technology Stack
 
 ### Frontend
 
@@ -107,7 +107,7 @@ The final methodology and model selection will be determined through research an
 
 ---
 
-## 🗂️ Project Architecture
+## Project Architecture
 
 The intended high-level workflow is:
 
@@ -148,7 +148,7 @@ This represents the intended architecture and is subject to implementation and r
 
 ---
 
-## 🔬 Dataset Research
+## Dataset Research
 
 Dataset investigation is an important part of the project's research foundation.
 
@@ -166,7 +166,7 @@ The objective is to establish a reliable experimental foundation before finalisi
 
 ---
 
-## 🛣️ Development Roadmap
+## Development Roadmap
 
 - [x] Initial project repository established.
 - [x] Initial project direction and objectives defined.
@@ -185,7 +185,7 @@ The objective is to establish a reliable experimental foundation before finalisi
 
 ---
 
-## 🌟 Core Philosophy
+## Core Philosophy
 
 Phisherman is being developed around three fundamental principles:
 
@@ -200,7 +200,7 @@ Evaluate model performance, confidence and generalisation instead of relying on 
 
 ---
 
-## 📌 Disclaimer
+## Disclaimer
 
 Phisherman is currently an academic research and development project. It is not yet a production-ready email security solution.
 
